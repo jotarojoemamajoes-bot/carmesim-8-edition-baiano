@@ -1,0 +1,16 @@
+{
+ "variants": {
+  "age=0": {
+   "model": "carmesim:block/pe_de_cafe_0"
+  },
+  "age=1": {
+   "model": "carmesim:block/pe_de_cafe_1"
+  },
+  "age=2": {
+   "model": "carmesim:block/pe_de_cafe_2"
+  },
+  "age=3": {
+   "model": "carmesim:block/pe_de_cafe_3"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "kagune_abrir": {
+  "sounds": [
+   "carmesim:kagune_abrir"
+  ]
+ },
+ "kagune_golpe": {
+  "sounds": [
+   "carmesim:kagune_golpe"
+  ]
+ },
+ "quinque_golpe": {
+  "sounds": [
+   "carmesim:quinque_golpe"
+  ]
+ },
+ "telefone": {
+  "sounds": [
+   "carmesim:telefone"
+  ]
+ },
+ "corte": {
+  "sounds": [
+   "carmesim:corte"
+  ]
+ },
+ "impacto": {
+  "sounds": [
+   "carmesim:impacto"
+  ]
+ },
+ "sangue": {
+  "sounds": [
+   "carmesim:sangue"
+  ]
+ },
+ "membro": {
+  "sounds": [
+   "carmesim:membro"
+  ]
+ }
+}

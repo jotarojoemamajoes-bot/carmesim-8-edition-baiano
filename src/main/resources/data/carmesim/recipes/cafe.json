@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "carmesim:grao_cafe"
+  },
+  {
+   "item": "carmesim:grao_cafe"
+  },
+  {
+   "item": "minecraft:glass_bottle"
+  }
+ ],
+ "result": {
+  "item": "carmesim:cafe"
+ }
+}

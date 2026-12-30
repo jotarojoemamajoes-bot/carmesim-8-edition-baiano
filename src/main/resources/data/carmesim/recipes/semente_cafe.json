@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "carmesim:grao_cafe"
+  }
+ ],
+ "result": {
+  "item": "carmesim:semente_cafe",
+  "count": 2
+ }
+}

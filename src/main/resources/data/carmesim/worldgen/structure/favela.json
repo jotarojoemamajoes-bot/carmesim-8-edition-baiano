@@ -1,0 +1,7 @@
+{
+ "type": "carmesim:favela",
+ "biomes": "#carmesim:has_city",
+ "step": "surface_structures",
+ "terrain_adaptation": "beard_thin",
+ "spawn_overrides": {}
+}
